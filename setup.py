@@ -20,10 +20,9 @@ setup(
     version='0.1.0',
     py_modules=['segale_align', 'segale_eval'],
     packages=find_packages(),
-    # spacy is currently pinned to v3.8.4, which only has wheels for python 3.10, 3.11, 3.12
-    python_requires='>=3.10,<3.13',
+    python_requires='>=3.10',
     install_requires=[
-        'spacy==3.8.4',
+        'spacy>=3.8.13',
         'torch==2.12.0',
         'numpy>=1.23.5',
         'pandas==2.2.3',
